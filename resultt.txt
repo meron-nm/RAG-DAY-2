@@ -1,0 +1,30 @@
+@@ -1 +1,29 @@
+Query: What is my goal?
+Top-K: 3
+
+Result 1:
+My goal is to grow as a software developer while gaining hands-on experience in AI and modern technologies, contributing to innovative projects, and continuously improving my skills
+
+Result 2:
+My goal is to grow as a software developer while gaining hands-on experience in AI and modern technologies, contributing to innovative projects, and continuously improving my skills
+
+Result 3:
+My goal is to grow as a software developer while gaining hands-on experience in AI and modern technologies, contributing to innovative projects, and continuously improving my skills
+
+🔎 Query: Tell me about my experience
+Top-K: 2
+
+Result 1:
+Hands-on experience in programming and software development.
+
+Result 2:
+Hands-on experience in programming and software development.
+
+🔎 Query: Tell me about the project
+Top-K: 2
+
+Result 1:
+From my achievements i can mention academic projects in software development and good problem-solving and debugging skills
+
+Result 2:
+My project is titled as Design and Implementation of a Semantic Vector Search Engine
